@@ -1,4 +1,4 @@
-# Spinal-bootcamp [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jijingg/Spinal-bootcamp/binder)
+# Spinal-bootcamp [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ethanchy/Spinal-bootcamp/binder)
 
 This is SpinalHDL Tutorial, More important, it's a spinalHDL run-time environment.
 
@@ -17,7 +17,7 @@ There are two ways, you can run online or locally
 
 ### Online 
 
-click [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jijingg/Spinal-bootcamp/binder) and start 
+click [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ethanchy/Spinal-bootcamp/binder) and start
 
 ### Local
 

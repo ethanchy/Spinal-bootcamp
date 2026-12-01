@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -euo pipefail
+
 SCALA_VERSION=2.12.8 ALMOND_VERSION=0.5.0
 
 # Install coursier
@@ -14,9 +16,6 @@ chmod +x coursier
     --sources --default=true \
     -o almond
 ./almond --install
-
-# Install required Jupyter/JupyterLab extensions
-jupyter labextension install @jupyterlab/plotly-extension
 
 # Install custom Javascript for solutions
 mkdir -p ~/.jupyter/custom
