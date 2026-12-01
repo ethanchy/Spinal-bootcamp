@@ -22,7 +22,7 @@ click [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/g
 ### Local
 
 ```shell
-$: git clone https://github.com/jijingg/Spinal-bootcamp
+$: git clone https://github.com/ethanchy/Spinal-bootcamp.git
 $: cd Spinal-bootcamp
 $: jupyter notebook &
 ```
